@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suneina — Automation QA Engineer</title>
+<meta name="description" content="Suneina Jemima Cheeran — automation QA engineer and SDET building Playwright frameworks, API automation, CI pipelines and GenAI test agents with MCP.">
+<meta property="og:title" content="Suneina Jemima Cheeran — Automation QA Engineer">
+<meta property="og:description" content="Playwright frameworks, API automation and GenAI test agents. Open to AI automation QA and SDET roles.">
+<meta property="og:image" content="https://suneinajemima.github.io/og.jpg">
+<meta property="og:url" content="https://suneinajemima.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23f7a6e6%22/%3E%3Cstop offset=%221%22 stop-color=%22%23a99cf7%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22url(%23g)%22/%3E%3Ctext x=%2232%22 y=%2243%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-weight=%22800%22 font-size=%2230%22 fill=%22%231a0a18%22%3ES%3C/text%3E%3C/svg%3E">
+<meta name="claude:search" content="A dark, glassy personal portfolio with the owner's photo and a portrait series that cycles through her soft skills as roles with line-drawn props, for an automation QA engineer working with Playwright, GenAI agents, MCP and API testing. Visitors can run a simulated Playwright suite with a self-healing agent, explore skills in an animated glass, step through an interactive work-experience timeline, filter projects and send a message. It looks like a plum-toned dashboard app with frosted cards and dot-matrix numbers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Doto:wght@700;900&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--h:318;--bg:hsl(var(--h) 30% 8%);--bg2:hsl(calc(var(--h) - 40) 35% 14%);--glass:hsl(var(--h) 30% 96% / .07);--line:hsl(var(--h) 60% 92% / .14);--ink:hsl(var(--h) 30% 96%);--mute:hsl(var(--h) 15% 74%);--acc:hsl(calc(var(--h) + 12) 90% 78%);--acc2:hsl(calc(var(--h) - 70) 85% 76%);--good:hsl(150 60% 70%)}
+:root[data-theme=light]{color-scheme:light;--bg:hsl(var(--h) 45% 95%);--bg2:hsl(calc(var(--h) - 40) 50% 90%);--glass:hsl(0 0% 100% / .55);--line:hsl(var(--h) 30% 30% / .14);--ink:hsl(var(--h) 35% 14%);--mute:hsl(var(--h) 12% 38%);--acc:hsl(calc(var(--h) + 12) 70% 50%);--acc2:hsl(calc(var(--h) - 70) 60% 50%);--good:hsl(150 60% 32%)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;background:radial-gradient(1200px 700px at 85% -10%,var(--bg2),transparent 60%),radial-gradient(900px 600px at -10% 40%,hsl(calc(var(--h) - 20) 40% 16% / .9),transparent 60%),var(--bg);background-attachment:fixed;transition:background .6s}
+h1,h2,h3{line-height:1.05;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(32px,5vw,48px);font-weight:800}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:28px;backdrop-filter:blur(22px) saturate(1.3);-webkit-backdrop-filter:blur(22px) saturate(1.3);box-shadow:0 20px 60px -30px hsl(var(--h) 60% 4% / .8),inset 0 1px 0 hsl(0 0% 100% / .08)}
+.dot{font-family:Doto,monospace;font-weight:900;letter-spacing:.02em}
+.mute{color:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--ink);font:600 15px "Plus Jakarta Sans",sans-serif;cursor:pointer;text-decoration:none;transition:transform .25s,background .25s}
+.btn.main{background:var(--ink);color:var(--bg);border-color:transparent}
+.btn:hover{transform:translateY(-2px)}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+section.wrap{padding-top:clamp(70px,10vw,130px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+#glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,hsl(var(--h) 90% 70% / .16),transparent 65%);transform:translate(-50%,-50%);left:50%;top:30%;transition:left .5s ease-out,top .5s ease-out}
+.blob{position:fixed;z-index:0;border-radius:50%;filter:blur(2px);pointer-events:none;opacity:.55}
+.blob.b1{width:120px;height:120px;right:6%;top:58%;background:radial-gradient(circle at 30% 30%,#fff9,var(--acc) 40%,hsl(var(--h) 60% 40%));animation:fl 9s ease-in-out infinite}
+.blob.b2{width:60px;height:60px;left:4%;top:20%;background:radial-gradient(circle at 30% 30%,#fffa,var(--acc2) 45%,hsl(calc(var(--h) - 70) 50% 35%));animation:fl 7s ease-in-out infinite reverse}
+@keyframes fl{50%{transform:translateY(-30px) rotate(20deg)}}
+main,header,footer{position:relative;z-index:1}
+header{position:sticky;top:14px;z-index:20;margin-top:14px}
+nav{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 10px;border-radius:999px}
+.logo{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a0a18;font-weight:800;font-size:18px;flex:none}
+nav .links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav .links a{flex:none;padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;color:var(--mute);white-space:nowrap;transition:.25s}
+nav .links a:hover,nav .links a.on{color:var(--ink);background:var(--glass)}
+.look{position:relative;flex:none}
+.look>button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:conic-gradient(var(--acc),var(--acc2),var(--acc));cursor:pointer}
+#pal{position:absolute;right:0;top:56px;padding:18px;width:250px;display:none}
+#pal.open{display:block;animation:pop .3s cubic-bezier(.2,.9,.3,1.3)}
+@keyframes pop{from{opacity:0;transform:scale(.9) translateY(-8px)}}
+#pal p{font-weight:700;margin-bottom:12px}
+.sw{display:flex;gap:12px}
+.sw button{width:44px;height:44px;border-radius:50%;border:2px solid transparent;cursor:pointer;transition:.2s}
+.sw button.on{border-color:var(--ink);transform:scale(1.1)}
+@media(max-width:640px){nav .links a{padding:10px 10px;font-size:13px}}
+</style>
+<div id="glow"></div><div class="blob b1"></div><div class="blob b2"></div>
+<header class="wrap">
+  <nav class="card">
+    <div class="logo">S</div>
+    <div class="links">
+      <a href="#home">Home</a><a href="#roles">Roles</a><a href="#lab">Test lab</a><a href="#experience">Experience</a><a href="#courses">Courses</a><a href="#journey">Journey</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </div>
+    <div class="look">
+      <button id="lookBtn" aria-label="Change colour look" aria-expanded="false"></button>
+      <div id="pal" class="card">
+        <p>Look</p>
+        <div class="sw" id="sw"></div>
+        <p class="mute" style="font-weight:500;font-size:13px;margin:14px 0 0">Press <b>Ctrl K</b> anywhere to jump around.</p>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(40px,7vw,90px)}
+.hero h1{font-size:clamp(44px,7vw,84px);font-weight:800;line-height:.98}
+.hero h1 .dot{display:block;font-size:.95em;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:34em;margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.status{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border-radius:999px;font-size:14px;font-weight:600;margin-bottom:26px}
+.status i{width:10px;height:10px;border-radius:50%;background:var(--good);box-shadow:0 0 0 0 var(--good);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px transparent}}
+.stage{position:relative;min-height:620px;display:flex;justify-content:center;align-items:flex-end;perspective:1200px}
+.halo{position:absolute;left:50%;top:46%;width:min(440px,86%);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 35% 30%,hsl(var(--h) 90% 88%),var(--acc) 45%,hsl(calc(var(--h) - 60) 60% 45%) 100%);box-shadow:0 0 120px -10px var(--acc)}
+.ring{position:absolute;left:50%;top:46%;width:min(520px,98%);aspect-ratio:1;translate:-50% -50%;border-radius:50%;border:2px dashed hsl(var(--h) 80% 85% / .35);animation:spin 40s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+.me{position:relative;width:min(400px,78%);height:auto;display:block;filter:drop-shadow(0 30px 40px hsl(var(--h) 60% 5% / .6));-webkit-mask:linear-gradient(#000 82%,transparent);mask:linear-gradient(#000 82%,transparent)}
+.fl{position:absolute;animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{translate:0 -12px}}
+.f1{left:0;bottom:6%;width:220px;padding:16px!important;animation-delay:-2s}
+.f2{left:0;top:8%;width:190px;padding:16px!important}
+.f3{right:0;top:38%;width:190px;padding:16px!important;animation-delay:-4s}
+.stage .clock{font-size:40px}
+.stage .card{padding:22px;transform-style:preserve-3d;transition:transform .4s ease-out}
+.gauge{text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center}.gauge .tag{align-self:center}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:hsl(var(--h) 60% 90% / .1);border:1px solid var(--line)}
+.gauge svg{width:100%;max-width:180px;display:block;margin:6px auto 0}
+.gnum{font-size:44px;line-height:1;color:var(--acc);margin-top:-56px;position:relative}
+.gauge small{display:block;color:var(--mute);font-size:13px;margin-top:6px}
+.mini h3{font-size:15px;font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.clock{font-size:clamp(40px,5vw,56px);line-height:1;color:var(--ink)}
+.days{display:flex;gap:6px;margin-top:12px}
+.days b{flex:1;height:30px;border-radius:10px;background:hsl(var(--h) 60% 90% / .08);border:1px solid var(--line)}
+.days b.on{background:linear-gradient(160deg,var(--acc),var(--acc2));border:0}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.stage{min-height:460px}.f1{width:150px;bottom:2%;left:-4px}.f2{width:132px;top:auto;bottom:40%;left:-4px}.f2 p,.f3 p{display:none}.f3{width:132px;top:auto;bottom:4%;right:-4px}.me{width:min(320px,88%);margin-left:auto;margin-right:-6%}.stage .clock{font-size:30px}.gnum{font-size:34px;margin-top:-44px}.logo{display:none}}
+</style>
+<div class="wrap hero" id="home">
+  <div class="reveal">
+    <div class="status card"><i></i>Open to AI automation QA and SDET roles</div>
+    <h1>Hi, I'm Suneina.<span class="dot">I automate quality</span>with Playwright and AI.</h1>
+    <p class="lead">Automation QA engineer with 4+ years building Playwright frameworks, API automation and CI pipelines — and, lately, GenAI test agents wired to Jira, GitHub and databases through MCP.</p>
+    <div class="cta">
+      <a class="btn main magnet" href="#lab">Watch an agent heal a test ▸</a>
+      <a class="btn magnet" href="#experience">See experience</a>
+      <a class="btn magnet cvbtn" href="Suneina_Jemima_Cheeran_CV.pdf" download>Download CV ↓</a>
+    </div>
+  </div>
+  <div class="stage reveal">
+    <div class="halo"></div><div class="ring"></div>
+    <img class="me" src="me.webp" alt="Suneina Jemima Cheeran" width="560" height="847">
+    <div class="card gauge tilt fl f1">
+      <span class="tag">● Suite health</span>
+      <svg viewBox="0 0 200 120" aria-hidden="true">
+        <defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="var(--acc2)"/><stop offset="1" stop-color="var(--acc)"/></linearGradient></defs>
+        <g id="ticks"></g>
+        <path d="M20 105 A80 80 0 0 1 180 105" fill="none" stroke="var(--line)" stroke-width="12" stroke-linecap="round"/>
+        <path id="arc" d="M20 105 A80 80 0 0 1 180 105" fill="none" stroke="url(#gg)" stroke-width="12" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100" style="opacity:0;transition:stroke-dasharray 1.2s cubic-bezier(.2,.8,.2,1),opacity .3s"/>
+      </svg>
+      <div class="gnum dot" id="gnum">0</div>
+      <small id="gtxt">tests passing · press run below</small>
+    </div>
+    <div class="card mini tilt fl f2">
+      <h3>Dubai, right now</h3>
+      <div class="clock dot" id="clock">00:00</div>
+      <p class="mute" style="font-size:13px;margin-top:8px">Happy to work across time zones.</p>
+    </div>
+    <div class="card mini tilt fl f3">
+      <h3>AI-assisted QA</h3>
+      <div class="clock dot" style="color:var(--acc)">−60%</div>
+      <p class="mute" style="font-size:13px;margin-top:8px">repetitive QA work, at QBurst.</p>
+    </div>
+  </div>
+</div>
+
+<style>
+.comic{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center}
+.panel{--rc:#f3d9a4;position:relative;height:580px;border:1px solid var(--line);border-radius:32px;overflow:hidden;cursor:pointer;background:radial-gradient(60% 55% at 60% 42%,color-mix(in srgb,var(--rc) 42%,transparent),transparent 70%),linear-gradient(160deg,hsl(var(--h) 30% 14%),hsl(var(--h) 35% 7%));box-shadow:0 40px 80px -40px #000,inset 0 1px 0 hsl(0 0% 100% / .08);transition:background .9s}
+.panel::before{content:"";position:absolute;left:60%;top:42%;width:760px;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 46px,hsl(0 0% 100% / .07) 47px 48px);animation:spin 80s linear infinite}
+.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,hsl(var(--h) 35% 6% / .85));pointer-events:none}
+.fig{position:absolute;bottom:-50px;left:60%;width:370px;translate:-50% 0;aspect-ratio:560/847}
+.fig img{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px #0009) drop-shadow(0 0 30px color-mix(in srgb,var(--rc) 35%,transparent))}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 6px var(--rc))}
+.props,.props *{fill:none!important;stroke:#fff!important;stroke-width:3!important;stroke-linecap:round;stroke-linejoin:round}
+.props text{fill:#fff!important;stroke:none!important;font-family:"Instrument Serif",serif!important;font-style:italic;font-weight:400!important}
+.cap{position:absolute;left:28px;top:26px;z-index:3;max-width:62%}
+.cap small{display:block;font:500 13px "Plus Jakarta Sans",sans-serif;color:hsl(0 0% 100% / .7);margin-bottom:6px}
+.cap b{display:block;font:italic 400 clamp(34px,4.4vw,52px)/1 "Instrument Serif",serif;color:#fff;letter-spacing:-.01em}
+.pow{position:absolute;left:28px;right:28px;bottom:24px;z-index:3;color:hsl(0 0% 100% / .85);font-size:15.5px;max-width:30em}
+.pow::before{content:"";display:block;width:40px;height:1px;background:var(--rc);margin-bottom:12px}
+.panel.go .fig{animation:soft 1s cubic-bezier(.2,.8,.2,1)}
+.panel.go .cap,.panel.go .pow{animation:soft .9s .15s both cubic-bezier(.2,.8,.2,1)}
+.panel.go .props *{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1.6s .3s forwards cubic-bezier(.4,0,.2,1)}
+.panel.go .props text{animation:soft .8s 1s both}
+@keyframes soft{from{opacity:0;filter:blur(10px);translate:0 14px}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.idle .fig{animation:bob 6s ease-in-out infinite}
+.rlist{display:grid;gap:4px}
+.rbtn{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:center;text-align:left;padding:14px 18px;border-radius:20px;border:1px solid transparent;background:transparent;color:var(--mute);font:inherit;cursor:pointer;transition:background .4s,border-color .4s,color .4s}
+.rbtn:hover{color:var(--ink)}
+.rbtn i{font:900 15px Doto,monospace;font-style:normal;color:var(--c);min-width:24px}
+.rbtn b{font:italic 400 24px/1.1 "Instrument Serif",serif;letter-spacing:-.01em}
+.rbtn span{grid-column:2;color:var(--mute);font-size:14.5px;max-height:0;overflow:hidden;transition:max-height .5s}
+.rbtn.on{background:var(--glass);border-color:var(--line);color:var(--ink)}
+.rbtn.on span{max-height:80px}
+@media(max-width:860px){.comic{grid-template-columns:minmax(0,1fr)}.panel{height:500px}.fig{width:310px}.rlist{grid-auto-flow:column;grid-auto-columns:minmax(230px,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.rbtn{scroll-snap-align:start;align-content:start}.rbtn span{max-height:80px}}
+@media(max-width:420px){.panel{height:460px}.fig{width:270px;left:62%}.pow{display:none}}
+</style>
+<section class="wrap" id="roles">
+  <div class="head reveal">
+    <h2>Beyond the scripts</h2>
+    <p>The soft skills I bring to a team, one portrait at a time. Tap a role or let them play.</p>
+  </div>
+  <div class="comic">
+    <div class="panel reveal idle" id="panel" aria-live="polite">
+      <div class="cap"><small id="capn"></small><b id="cap"></b></div>
+      <div class="fig"><img id="me2" src="r_denim.webp" alt="Suneina" width="560" height="847"><svg viewBox="0 0 560 847" aria-hidden="true"><g class="props" id="props" stroke="#15070f" stroke-width="6"></g></svg></div>
+      <div class="pow" id="pow"></div>
+    </div>
+    <div class="rlist reveal" id="rlist" role="tablist" aria-label="Soft skills"></div>
+  </div>
+</section>
+
+<style>
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:34px}
+.head p{max-width:30em;color:var(--mute)}
+.bento{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px}
+.run{padding:24px;display:flex;flex-direction:column;min-height:440px}
+.runtop{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.runtop h3{font-size:22px}
+.term{white-space:pre-wrap;flex:1;border-radius:20px;background:hsl(var(--h) 40% 5% / .75);border:1px solid var(--line);padding:18px;font:500 13.5px/1.75 ui-monospace,SFMono-Regular,Menlo,monospace;color:#e9dcea;overflow:auto;max-height:330px}
+:root[data-theme=light] .term{background:hsl(var(--h) 35% 14%)}
+.term .ok{color:#8ff0bd}.term .warn{color:#ffd27a}.term .dim{color:#a89aab}.term .hd{color:#f3b6ea;font-weight:700}
+.bar{height:8px;border-radius:9px;background:hsl(var(--h) 60% 90% / .1);margin-top:14px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc2),var(--acc));transition:width .3s}
+.glassbox{padding:24px;display:flex;flex-direction:column}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:40px;padding:0 15px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:600 14px "Plus Jakarta Sans",sans-serif;cursor:pointer;transition:.25s}
+.chips button.on{background:var(--ink);color:var(--bg);border-color:transparent}
+.glassrow{display:flex;align-items:end;gap:22px;margin-top:24px;flex:1}
+.glass{position:relative;width:120px;height:170px;flex:none;border:3px solid hsl(var(--h) 60% 95% / .45);border-top:0;border-radius:6px 6px 30px 30px;overflow:hidden;clip-path:polygon(0 0,100% 0,88% 100%,12% 100%)}
+.water{position:absolute;left:0;right:0;bottom:0;height:0;background:linear-gradient(180deg,var(--acc2),hsl(calc(var(--h) - 90) 80% 55%));transition:height 1.1s cubic-bezier(.3,1.4,.5,1)}
+.water::before{content:"";position:absolute;left:-50%;top:-10px;width:200%;height:20px;background:radial-gradient(circle at 25% 100%,transparent 9px,var(--acc2) 10px) 0 0/40px 20px repeat-x;animation:wave 3s linear infinite}
+@keyframes wave{to{transform:translateX(40px)}}
+.glassinfo .dot{font-size:52px;line-height:1;color:var(--acc2)}
+.glassinfo h4{margin:8px 0 4px;font-size:18px}
+.glassinfo p{color:var(--mute);font-size:14.5px}
+.small{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.small .card{padding:22px}
+.small h3{font-size:17px;margin:10px 0 6px}
+.small p{color:var(--mute);font-size:14.5px}
+.icon3d{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(145deg,hsl(var(--h) 90% 88%),var(--acc) 50%,hsl(var(--h) 50% 45%));box-shadow:inset 0 2px 4px #fff8,0 10px 20px -8px var(--acc)}
+.icon3d svg{width:24px;height:24px;stroke:#3a1236;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.bento{grid-template-columns:minmax(0,1fr)}.small{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap" id="lab">
+  <div class="head reveal">
+    <h2>Test lab</h2>
+    <p>Press run: a Playwright-style suite executes, a locator breaks, and a Healer agent repairs it — the kind of workflow I build.</p>
+  </div>
+  <div class="bento">
+    <div class="card run reveal">
+      <div class="runtop">
+        <h3>checkout.spec.js</h3>
+        <div class="chips"><button id="runBtn" class="on">▸ Run suite</button><button id="flakyBtn" aria-pressed="true">Healer agent: on</button></div>
+      </div>
+      <div class="term" id="term" aria-live="polite"><span class="dim">$ npx playwright test --project=chromium</span>
+<span class="dim">Waiting for you to press run…</span></div>
+      <div class="bar"><i id="prog"></i></div>
+      <p class="mute" style="font-size:12.5px;margin-top:10px">A simulated run, for demonstration.</p>
+    </div>
+    <div class="card glassbox reveal">
+      <h3 style="font-size:22px;margin-bottom:14px">Skills, filling up</h3>
+      <div class="chips" id="skillTabs"></div>
+      <div class="glassrow">
+        <div class="glass"><div class="water" id="water"></div></div>
+        <div class="glassinfo"><div class="dot" id="skillPct">0</div><h4 id="skillName"></h4><p id="skillNote"></p></div>
+      </div>
+      <p class="mute" style="font-size:12.5px;margin-top:14px">Self-assessed levels.</p>
+    </div>
+    <div class="small">
+      <div class="card reveal tilt"><div class="icon3d"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></div><h3>Framework design</h3><p>Playwright frameworks with POM and fixtures that cut execution time 40% and maintenance effort 30%.</p></div>
+      <div class="card reveal tilt"><div class="icon3d"><svg viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 6l-2 12"/></svg></div><h3>Agentic testing</h3><p>LLM agents that plan, generate, run and self-heal tests, connected through MCP to Jira, GitHub, APIs and databases.</p></div>
+      <div class="card reveal tilt"><div class="icon3d"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg></div><h3>Testing the AI</h3><p>DeepEval-based evaluation of LLM outputs, plus hallucination, prompt and context checks on AI features.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:18px}
+.stats .card{padding:22px 24px}
+.stats .dot{font-size:clamp(44px,6vw,64px);line-height:1;color:var(--acc)}
+.stats p{color:var(--mute);font-size:14.5px;margin-top:6px}
+.xp{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:18px;align-items:start}
+.track{position:relative;display:grid;gap:10px;padding-left:28px}
+.track::before{content:"";position:absolute;left:9px;top:20px;bottom:20px;width:2px;background:var(--line);border-radius:2px}
+.role{position:relative;text-align:left;padding:16px 18px;border-radius:22px;border:1px solid transparent;background:transparent;color:var(--ink);font:inherit;cursor:pointer;transition:background .3s,border-color .3s,transform .3s}
+.role::before{content:"";position:absolute;left:-25px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:.3s}
+.role:hover{background:hsl(var(--h) 60% 90% / .06)}
+.role.on{background:var(--glass);border-color:var(--line);transform:translateX(4px)}
+.role.on::before{background:var(--acc);border-color:var(--acc);box-shadow:0 0 0 6px hsl(var(--h) 90% 75% / .18)}
+.role b{display:block;font-size:16.5px}
+.role span{color:var(--mute);font-size:14px}
+.role .t{position:absolute;left:0;bottom:0;height:3px;width:0;border-radius:3px;background:linear-gradient(90deg,var(--acc2),var(--acc))}
+.detail{padding:clamp(24px,3.5vw,36px);position:sticky;top:100px;overflow:hidden}
+.detail .mono{width:72px;height:72px;border-radius:24px;display:grid;place-items:center;font-weight:800;font-size:22px;color:#2a0c27;background:linear-gradient(145deg,hsl(var(--h) 90% 90%),var(--acc) 55%,hsl(var(--h) 50% 45%));box-shadow:inset 0 2px 5px #fff9,0 14px 30px -12px var(--acc)}
+.detail h3{font-size:clamp(26px,3vw,34px);margin:18px 0 6px}
+.detail .co{font-size:18px;font-weight:600;color:var(--acc)}
+.dur{display:flex;align-items:baseline;gap:10px;margin:22px 0 4px}
+.dur .dot{font-size:clamp(48px,6vw,68px);line-height:1}
+.fade{animation:fd .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes fd{from{opacity:0;transform:translateY(12px)}}
+.xnav{display:flex;gap:10px;margin-top:22px}
+.xnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:18px;cursor:pointer}
+.extra{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}.extra .card{padding:26px}.extra h3{font-size:20px;margin-bottom:10px}.extra ul{margin:0;padding-left:18px;color:var(--mute)}.extra li{margin:8px 0}.extra b{color:var(--ink)}.detail ul{margin:18px 0 0;padding-left:18px;color:var(--mute);font-size:15px}.detail li{margin:8px 0}.detail em{font-style:normal;color:var(--acc);font-weight:700}@media(max-width:760px){.extra{grid-template-columns:minmax(0,1fr)}}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:18px}
+.cert{padding:20px;display:flex;gap:14px;align-items:center;transition:transform .3s}
+.cert:hover{transform:translateY(-4px)}
+.cert .icon3d{flex:none}
+.cert b{display:block;font-size:15px;line-height:1.3}
+.cert span{color:var(--mute);font-size:13px}
+@media(max-width:860px){.xp{grid-template-columns:minmax(0,1fr)}.detail{position:static}.stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats .card:last-child{grid-column:span 2}}
+</style>
+<section class="wrap" id="experience">
+  <div class="head reveal">
+    <h2>Where I've automated</h2>
+    <p>Three roles, from Selenium suites at Infosys to GenAI test agents at QBurst. Pick a role, or let the timeline play.</p>
+  </div>
+  <div class="stats">
+    <div class="card reveal"><div class="dot" id="sYears">0</div><p>years in test automation</p></div>
+    <div class="card reveal"><div class="dot" id="sRep">0</div><p>less repetitive QA with AI agents</p></div>
+    <div class="card reveal"><div class="dot" id="sExec">0</div><p>faster runs from my Playwright framework</p></div>
+  </div>
+  <div class="xp">
+    <div class="track reveal" id="track" role="tablist" aria-label="Work experience"></div>
+    <div class="card detail reveal" id="detail" role="tabpanel" aria-live="polite"></div>
+  </div>
+  <div class="extra">
+    <div class="card reveal"><h3>Recognition</h3><ul>
+      <li>Multiple Insta Awards at Infosys for automation and delivery</li>
+      <li>Commended by the client for ownership on a major transformation programme</li>
+      <li>Acting QA lead across several project cycles; mentor to junior QA engineers</li></ul></div>
+    <div class="card reveal"><h3>Education</h3><ul>
+      <li><b>M.Tech, Signal Processing</b> · Government Engineering College, Kozhikode · 2020–2022</li>
+      <li><b>B.Tech, Electrical and Electronics</b> · College of Engineering, Chengannur · 2016–2020</li>
+      <li><b>Published in IEEE Transactions on Circuits and Systems I</b> (2025) — low-complexity variable digital filters</li></ul></div>
+  </div>
+  <div class="certs" id="certs"></div>
+</section>
+
+<style>
+.cstats{display:flex;flex-wrap:wrap;gap:6px 28px;margin-bottom:14px}
+.cstats div{display:flex;align-items:baseline;gap:8px}
+.cstats .dot{font-size:32px;line-height:1;color:var(--acc)}
+.cstats span{color:var(--mute);font-size:14px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px;margin-top:14px}
+.course{padding:10px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 14px;align-items:center;border-radius:20px;transition:transform .3s}
+.course.hide{display:none}
+.course .thumb{grid-row:span 3;position:relative;width:96px;aspect-ratio:1.38;border-radius:10px;overflow:hidden;background:#fff;cursor:zoom-in;border:0;padding:0;display:block}
+.course .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.course:hover .thumb img{transform:scale(1.08)}
+.course h3{font-size:14.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.course .meta{font-size:12.5px;color:var(--mute)}
+.course .meta a{color:var(--acc);font-weight:700;text-decoration:none;margin-left:6px}
+.course .meta a:hover{text-decoration:underline}
+#cdlg{max-width:min(980px,94vw)}
+#cdlg .card{padding:14px;background:hsl(var(--h) 30% 12% / .95)}
+#cdlg img{width:100%;height:auto;display:block;border-radius:14px;background:#fff}
+#cdlg .bar2{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 6px 2px;flex-wrap:wrap}
+#cdlg .bar2 div{display:flex;gap:8px}
+#cdlg button,#cdlg a.btn{min-height:44px}
+</style>
+<section class="wrap" id="courses">
+  <div class="head reveal">
+    <h2>Courses and certificates</h2>
+    <p>Mostly AI in testing, plus Playwright, Git and prompt engineering. Tap a thumbnail to see the certificate.</p>
+  </div>
+  <div class="cstats reveal">
+    <div><b class="dot" id="cN">0</b><span>certificates</span></div>
+    <div><b class="dot" id="cH">0</b><span>hours of coursework</span></div>
+    <div><b class="dot" id="cA">0</b><span>on AI and agents</span></div>
+  </div>
+  <div class="chips reveal" id="cfilters"></div>
+  <div class="cgrid" id="cgrid"></div>
+  <dialog id="cdlg" aria-label="Certificate"><div class="card"><img id="cImg" alt=""><div class="bar2"><span id="cCap" class="mute" style="font-size:14px"></span><div><button class="btn" id="cPrev" aria-label="Previous certificate">←</button><button class="btn" id="cNext" aria-label="Next certificate">→</button><a class="btn main" id="cVer" target="_blank" rel="noopener">Verify ↗</a><button class="btn" id="cClose">Close</button></div></div></div></dialog>
+</section>
+
+<style>
+.jlist{display:grid;gap:12px}
+.jrow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;padding:16px 20px;cursor:pointer;transition:transform .3s,background .3s}
+.jrow:hover{transform:translateX(6px);background:hsl(var(--h) 60% 90% / .11)}
+.badge{width:62px;height:62px;border-radius:18px;display:grid;place-items:center;text-align:center;background:linear-gradient(160deg,hsl(var(--h) 70% 85% / .35),hsl(var(--h) 60% 50% / .25));border:1px solid var(--line);line-height:1}
+.badge .dot{font-size:26px;color:var(--acc)}
+.badge small{display:block;font-size:10.5px;color:var(--mute);font-weight:600;margin-top:2px}
+.jrow h3{font-size:18px}
+.lvl{display:flex;gap:4px;margin-top:6px;align-items:center;font-size:13px;color:var(--mute)}
+.lvl i{width:7px;height:7px;border-radius:50%;background:var(--line)}
+.lvl i.f{background:var(--acc)}
+.state{font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.state.done{color:var(--good)}.state.now{color:var(--acc)}
+.jmore{grid-column:2/-1;max-height:0;overflow:hidden;color:var(--mute);font-size:15px;transition:max-height .5s}
+.jrow.open .jmore{max-height:200px}
+@media(max-width:560px){.jrow{grid-template-columns:auto minmax(0,1fr)}.state{grid-column:2;justify-self:start}.jmore{grid-column:1/-1}}
+</style>
+<section class="wrap" id="journey">
+  <div class="head reveal">
+    <h2>How my automation grew</h2>
+    <p>Each level of my stack, logged like a challenge tracker. Tap one to open it.</p>
+  </div>
+  <div class="jlist" id="jlist"></div>
+</section>
+
+<style>
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:18px;margin-top:22px}
+.proj{padding:26px;display:flex;flex-direction:column;gap:14px;cursor:pointer;position:relative;overflow:hidden;transition:transform .4s ease-out,opacity .4s}
+.proj.hide{display:none}.proj:last-child:nth-child(odd){grid-column:1/-1}
+.proj::after{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,50%),hsl(var(--h) 90% 85% / .12),transparent 50%);pointer-events:none}
+.proj .art{height:150px;border-radius:20px;position:relative;overflow:hidden;background:linear-gradient(140deg,hsl(var(--h) 50% 30% / .7),hsl(calc(var(--h) - 60) 50% 30% / .7))}
+.proj h3{font-size:21px}
+.proj p{color:var(--mute);font-size:15px}
+.stack2{display:flex;flex-wrap:wrap;gap:6px}.proj .stack2{margin-top:auto}
+.stack2 span{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px;background:hsl(var(--h) 60% 90% / .1)}
+.tree{position:absolute;inset:16px;display:grid;align-content:start;gap:3px;font:500 12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:hsl(0 0% 100% / .78);overflow:hidden;white-space:nowrap}.tree b{color:#fff;font-weight:700}.plinks{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13.5px;flex-wrap:wrap}.plinks a{font-weight:700;color:var(--acc);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.plinks a:hover{text-decoration:underline}
+.art .ln{position:absolute;left:16px;right:16px;height:10px;border-radius:6px;background:hsl(0 0% 100% / .14)}
+.art .pill{position:absolute;right:16px;bottom:16px;padding:6px 12px;border-radius:999px;font:700 12px ui-monospace,monospace;background:#8ff0bd;color:#0d2a1c}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);max-width:min(640px,92vw);width:100%}
+dialog::backdrop{background:hsl(var(--h) 40% 4% / .6);backdrop-filter:blur(6px)}
+dialog .card{padding:30px;background:hsl(var(--h) 30% 14% / .92)}
+:root[data-theme=light] dialog .card{background:hsl(var(--h) 40% 97% / .95)}
+dialog h3{font-size:28px;margin-bottom:12px}
+dialog ul{padding-left:20px;color:var(--mute)}
+dialog li{margin:6px 0}
+</style>
+<section class="wrap" id="projects">
+  <div class="head reveal">
+    <h2>Projects</h2>
+    <p>Open-source work from my GitHub. Tap a card for the details, or jump straight to the code.</p>
+  </div>
+  <div class="chips reveal" id="filters"></div>
+  <div class="pgrid" id="pgrid"></div>
+  <div class="cta" style="margin-top:22px"><a class="btn magnet" href="https://github.com/suneinajemima" target="_blank" rel="noopener">All repos on GitHub ↗</a></div>
+  <dialog id="dlg"><div class="card"><h3 id="dT"></h3><p id="dP" class="mute"></p><ul id="dL"></ul><div class="cta" style="margin-top:18px"><a class="btn main" id="dA" href="https://github.com/suneinajemima" target="_blank" rel="noopener">View on GitHub ↗</a><button class="btn" id="dC">Close</button></div></div></dialog>
+</section>
+
+<style>
+.social{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.social .card{padding:clamp(24px,4vw,40px)}
+.reel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}.rlab{margin-top:24px;font-weight:700;font-size:14px;color:var(--mute)}
+.reel a{position:relative;text-decoration:none;aspect-ratio:9/14;border-radius:18px;padding:12px;display:flex;align-items:end;font-weight:700;font-size:13.5px;line-height:1.25;color:#fff;background:linear-gradient(180deg,transparent 55%,hsl(var(--h) 50% 6% / .9)),var(--img,none) center/cover,linear-gradient(150deg,var(--c1),var(--c2));box-shadow:0 18px 40px -20px #000;transition:transform .35s}
+.reel a:hover{transform:translateY(-6px) rotate(-1.5deg)}.reel .play{position:absolute;top:50%;left:50%;width:48px;height:48px;margin:-34px 0 0 -24px;border-radius:50%;background:hsl(0 0% 100% / .25);backdrop-filter:blur(6px);border:1px solid hsl(0 0% 100% / .5);transition:transform .3s}.reel .play::after{content:"";position:absolute;left:19px;top:15px;border:9px solid transparent;border-left:13px solid #fff;border-right:0}.reel a:hover .play{transform:scale(1.15)}
+.big{font-size:clamp(34px,4.5vw,50px);line-height:1;color:var(--acc)}
+@media(max-width:800px){.social{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap" id="content">
+  <div class="social">
+    <div class="card reveal">
+      <span class="tag">Instagram · YouTube</span>
+      <h2 style="margin-top:14px">I teach what I learn.</h2>
+      <p class="mute" style="margin-top:12px;max-width:32em">Reels and Shorts on test automation and AI in QA — made for testers who want to level up.</p>
+      <p class="rlab">Instagram reels</p>
+      <div class="reel">
+        <a href="https://www.instagram.com/reel/DcoIZIYMpVC/" target="_blank" rel="noopener" style="--img:url(ig1.jpg);--c1:#c86fc9;--c2:#5b2a86"><i class="play"></i>Playwright hands-on scenarios</a>
+        <a href="https://www.instagram.com/reel/DdRfwWTsG2S/" target="_blank" rel="noopener" style="--img:url(ig2.jpg);--c1:#7a7ff0;--c2:#3a2370"><i class="play"></i>Playwright agents</a>
+        <a href="https://www.instagram.com/reel/DbVq4-dvcYJ/" target="_blank" rel="noopener" style="--img:url(ig3.jpg);--c1:#f08fb5;--c2:#6b2457"><i class="play"></i>How would you automate CAPTCHA and OTP?</a>
+      </div>
+      <p class="rlab">YouTube Shorts</p>
+      <div class="reel">
+        <a href="https://youtube.com/shorts/UFSzPrzWxT4" target="_blank" rel="noopener" style="--img:url(yt1.jpg);--c1:#ff8a9a;--c2:#7a1f3d"><i class="play"></i>Manual to automation tester</a>
+        <a href="https://youtube.com/shorts/TiVLRoGU0VY" target="_blank" rel="noopener" style="--img:url(yt2.jpg);--c1:#f7a072;--c2:#6e2a3a"><i class="play"></i>AI tools for testers</a>
+        <a href="https://youtube.com/shorts/dX5l3Kf45xQ" target="_blank" rel="noopener" style="--img:url(yt3.jpg?v=2);--c1:#e86fa8;--c2:#4a1f5c"><i class="play"></i>The Playwright interview question</a>
+      </div>
+    </div>
+    <div class="card reveal" style="display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:420px;background:linear-gradient(180deg,hsl(var(--h) 35% 8% / .85),hsl(var(--h) 35% 8% / .2) 40%,hsl(var(--h) 35% 8% / .9)),url(ig3.jpg) center 20%/cover;color:#fff">
+      <div><p class="mute">Find me at</p><p class="big dot" style="font-size:clamp(22px,2.7vw,32px);overflow-wrap:anywhere">@suneina_jemima_04</p></div>
+      <div class="cta"><a class="btn main magnet" href="https://www.instagram.com/suneina_jemima_04/" target="_blank" rel="noopener">Instagram ↗</a><a class="btn magnet" href="https://www.youtube.com/@suneinajemima" target="_blank" rel="noopener">YouTube ↗</a><a class="btn magnet" href="https://www.linkedin.com/in/suneina-cheeran" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,60px);align-items:center}
+form.card{padding:clamp(22px,4vw,36px);display:grid;gap:14px}
+label{font-size:13px;font-weight:600;color:var(--mute)}
+input,textarea{width:100%;margin-top:6px;font:500 16px "Plus Jakarta Sans",sans-serif;color:var(--ink);background:hsl(var(--h) 60% 90% / .08);border:1px solid var(--line);border-radius:18px;padding:14px 16px;min-height:52px}
+textarea{min-height:120px;resize:vertical}
+form .btn.main{justify-content:center;width:100%;min-height:56px;font-size:16px}
+#sent{display:none;font-size:14.5px;color:var(--mute)}
+#sent.show{display:block}
+footer{padding:80px 0 40px;color:var(--mute);font-size:14px}
+@media(hover:none){.kbd{display:none}}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:800px){.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap" id="contact">
+  <div class="contact">
+    <div class="reveal">
+      <h2>Need tests that run themselves?</h2>
+      <p class="mute" style="margin-top:16px;font-size:18px;max-width:28em">Tell me about the role or the product. I reply to every message.</p>
+      <p style="margin-top:22px;font-weight:600;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center">Email: <a id="mailTxt" href="mailto:suneinajemima@gmail.com" style="color:var(--acc)"></a><button class="btn" id="copyMail" type="button" style="min-height:40px;padding:0 16px;font-size:13.5px">Copy</button></p><div class="cta" style="margin-top:18px"><a class="btn main magnet cvbtn" href="Suneina_Jemima_Cheeran_CV.pdf" download>Download CV ↓</a><a class="btn magnet" href="https://www.linkedin.com/in/suneina-cheeran" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn magnet" href="https://github.com/suneinajemima" target="_blank" rel="noopener">GitHub ↗</a><a class="btn magnet" href="https://www.youtube.com/@suneinajemima" target="_blank" rel="noopener">YouTube ↗</a></div>
+    </div>
+    <form class="card reveal" id="form" style="position:relative">
+      <label>Your name<input id="fName" required autocomplete="name" placeholder="Alex from Acme"></label>
+      <label>Your email<input id="fMail" type="email" required autocomplete="email" placeholder="alex@acme.com"></label>
+      <input id="fHp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+      <label>Message<textarea id="fMsg" required placeholder="We're hiring an automation QA engineer…"></textarea></label>
+      <button class="btn main" type="submit">Compose email ▸</button>
+      <p id="sent" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Suneina Jemima Cheeran · built and tested with care</span><span class="kbd">Press Ctrl K to navigate</span></div></footer>
+
+<style>
+#cmd{max-width:min(520px,92vw)}
+#cmd .card{padding:10px}
+#cmd input{margin:0;border-radius:16px}
+#cmdList{list-style:none;margin:8px 0 0;padding:0}
+#cmdList li{padding:12px 14px;border-radius:14px;cursor:pointer;font-weight:600}
+#cmdList li.sel{background:hsl(var(--h) 60% 90% / .12)}
+</style>
+<dialog id="cmd"><div class="card"><input id="cmdIn" placeholder="Jump to…" aria-label="Jump to section"><ul id="cmdList"></ul></div></dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const EMAIL='suneinajemima@gmail.com';
+$('#mailTxt').textContent=EMAIL;$('#copyMail').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(EMAIL);b.textContent='Copied ✓'}catch(_){b.textContent='Select and copy'}setTimeout(()=>b.textContent='Copy',2000)});
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+/* palette */
+const looks=[['Plum',318],['Wine',340],['Midnight',255],['Lagoon',200]];
+const root=document.documentElement;
+function setLook(h){root.style.setProperty('--h',h);store.set('look',h);$$('#sw button').forEach(b=>b.classList.toggle('on',+b.dataset.h===+h))}
+$('#sw').innerHTML=looks.map(([n,h])=>`<button data-h="${h}" aria-label="${n}" title="${n}" style="background:linear-gradient(135deg,hsl(${h} 80% 75%),hsl(${h} 45% 25%))"></button>`).join('');
+$('#sw').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLook(b.dataset.h)});
+setLook(store.get('look')||318);
+$('#lookBtn').addEventListener('click',e=>{const p=$('#pal');p.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',p.classList.contains('open'))});
+document.addEventListener('click',e=>{if(!e.target.closest('.look'))$('#pal').classList.remove('open')});
+
+/* clock + streak */
+function tick(){$('#clock').textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Dubai',hour:'2-digit',minute:'2-digit'}).format(new Date())}
+tick();setInterval(tick,10000);
+
+
+/* gauge ticks */
+let t='';for(let i=0;i<=20;i++){const a=Math.PI*(1-i/20),r1=94,r2=i%5?99:102;t+=`<line x1="${100+r1*Math.cos(a)}" y1="${105-r1*Math.sin(a)}" x2="${100+r2*Math.cos(a)}" y2="${105-r2*Math.sin(a)}" stroke="var(--line)" stroke-width="2"/>`}
+$('#ticks').innerHTML=t;
+function gauge(pass,total){const p=total?Math.round(pass/total*100):0;$('#arc').style.strokeDasharray=`${p} 100`;$('#arc').style.opacity=p?1:0;count($('#gnum'),p,'%');$('#gtxt').textContent=`${pass} of ${total} tests passing`}
+function count(el,to,suf=''){const from=parseInt(el.textContent)||0,t0=performance.now();const f=n=>{const k=Math.min(1,(n-t0)/700);el.textContent=Math.round(from+(to-from)*(1-(1-k)**3))+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+
+/* test runner */
+const tests=[['login.spec.js','valid user can sign in',1.2],['login.spec.js','shows error for wrong password',0.9],['cart.spec.js','adds item to cart',1.6],['cart.spec.js','updates quantity and total',1.4,'flaky'],['checkout.spec.js','applies promo code',2.1],['checkout.spec.js','completes order as guest',2.8],['api/orders.spec.js','POST /orders returns 201',0.4],['a11y.spec.js','checkout page has no critical violations',1.1]];
+let retries=true,running=false;
+$('#flakyBtn').addEventListener('click',e=>{retries=!retries;e.currentTarget.textContent='Healer agent: '+(retries?'on':'off');e.currentTarget.setAttribute('aria-pressed',retries)});
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+$('#runBtn').addEventListener('click',async()=>{
+  if(running)return;running=true;const term=$('#term'),btn=$('#runBtn');btn.textContent='Running…';
+  const out=(h,c='')=>{const s=document.createElement('div');if(c)s.className=c;s.textContent=h;term.append(s);term.scrollTop=term.scrollHeight};
+  term.textContent='';out('$ npx playwright test --project=chromium','dim');if(retries)out('  Planner ✓  Generator ✓  Healer standing by','dim');out(`Running ${tests.length} tests using 2 workers`,'hd');
+  let pass=0,fail=0,flaky=0;gauge(0,tests.length);
+  for(const [i,[f,n,s,fl]] of tests.entries()){
+    await sleep(380+s*120);
+    if(fl){out(`  ✗ ${f} › ${n} (${s}s)`,'warn');out("    Timeout: locator('#btn-upd') not found",'dim');
+      if(retries){await sleep(500);out('    Healer → reads DOM snapshot, button id changed','dim');await sleep(500);out("    Healer → getByRole('button', { name: 'Update' })",'dim');await sleep(400);out(`  ✓ healed and re-run › ${n} (${(s*.8).toFixed(1)}s)`,'ok');pass++;flaky++}else fail++}
+    else{out(`  ✓ ${f} › ${n} (${s}s)`,'ok');pass++}
+    $('#prog').style.width=((i+1)/tests.length*100)+'%';gauge(pass,tests.length);
+  }
+  await sleep(300);out('');out(`  ${pass} passed${flaky?`, ${flaky} healed`:''}${fail?`, ${fail} failed`:''}`,fail?'warn':'hd');
+  if(flaky)out('  Healed locator proposed as a PR for review.','dim');
+  if(fail)out('  Switch the Healer agent on and run again.','dim');
+  btn.textContent='▸ Run again';running=false;
+});
+
+/* skills glass */
+const skills=[['Playwright',92,'Primary tool: framework design, POM, fixtures, cross-browser runs.'],['TypeScript / JS',85,'The language of my Playwright frameworks.'],['GenAI + MCP',80,'Planner, Generator and Healer agents; Jira, GitHub, API and DB MCP servers.'],['API testing',82,'RestAssured and Postman, API chaining across microservices.'],['Selenium + Java',75,'WebDriver, TestNG, JUnit — where my automation began.'],['CI/CD',70,'Git, GitHub Actions and Maven for automated regression.'],['LLM evaluation',72,'DeepEval metrics: correctness, relevance, faithfulness.']];
+$('#skillTabs').innerHTML=skills.map((s,i)=>`<button data-i="${i}">${s[0]}</button>`).join('');
+function pick(i){const [n,v,d]=skills[i];$$('#skillTabs button').forEach((b,j)=>b.classList.toggle('on',i==j));$('#water').style.height=v+'%';count($('#skillPct'),v,'%');$('#skillName').textContent=n;$('#skillNote').textContent=d}
+$('#skillTabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});
+
+/* journey */
+const journey=[
+ ['SE','Selenium WebDriver + Java','TestNG, JUnit','2022','UI and regression automation across 80+ web workflows, cross-browser.'],
+ ['API','API automation','Postman, RestAssured','2022','50+ APIs validated, with request chaining across microservice flows.'],
+ ['DB','Data-layer checks','SQL, MySQL','2022','100+ scenarios proving what the UI shows matches the database.'],
+ ['CI','Pipelines','Git, GitHub Actions, Maven','2022','Regression suites that run themselves on every change.'],
+ ['PW','Playwright frameworks','TypeScript/JS, POM, fixtures','2024','My primary tool: frameworks that run 40% faster and cost 30% less to maintain.'],
+ ['AI','Agents + MCP','LLMs, Planner/Generator/Healer, MCP','2026','Agents that plan, write, run and heal tests, reading Jira, GitHub and databases through MCP.'],
+ ['EV','Evaluating the AI','DeepEval','2026','Scoring LLM output for correctness, relevance and faithfulness before anyone trusts it.']];
+$('#jlist').innerHTML=journey.map(([b,t,tools,y,d],i)=>`<div class="card jrow reveal" tabindex="0" role="button" aria-expanded="false"><div class="badge"><div><span class="dot">${String(i+1).padStart(2,'0')}</span><small>${b}</small></div></div><div><h3>${t}</h3><div class="lvl">${tools}</div></div><span class="state done">Since ${y}</span><div class="jmore"><p style="padding-top:10px">${d}</p></div></div>`).join('');
+$('#jlist').addEventListener('click',e=>{const r=e.target.closest('.jrow');if(r){r.classList.toggle('open');r.setAttribute('aria-expanded',r.classList.contains('open'))}});
+$('#jlist').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('jrow')){e.preventDefault();e.target.click()}});
+
+/* projects */
+const GH='https://github.com/suneinajemima/';
+const projects=[
+ {t:'Enterprise Playwright Framework',r:'enterprise-playwright-automation-framework',k:'Frameworks',u:'Dec 2026',st:0,p:'An enterprise-style Playwright framework for an e-commerce store: UI and API tests, multi-environment config, generated test data and a reusable logged-in session.',s:['Playwright','JavaScript','POM','Fixtures','Faker','API','GitHub Actions'],tree:['config/environment.js','fixtures/pageFixture.js','pages/ (7 page objects)','tests/ smoke · auth · api'],l:['Switch environments with one variable (TEST_ENV), with required settings checked at start-up','Custom fixtures inject 7 page objects and the data utilities into every test','Faker generates new users; sign-up saves them to CSV and login reads them back','Setup project logs in once; authenticated tests reuse the saved session','API tests check the product catalogue alongside the UI suite','Smoke and regression tags, plus traces, screenshots and video on failure in CI']},
+ {t:'AI Job Application Agent',r:'job-agent',priv:1,k:'AI agents',u:'',st:0,p:'An agent that finds remote QA roles across job portals, scores each match, tailors my CV to the description and drafts cover letters and recruiter emails for my approval.',s:['AI agents','LLMs','Remotive API','Remote OK API','Human-in-the-loop'],tree:['profile/ (verified from CV)','discovery/ (multi-portal)','filters/eligibility','queue/ (review → send)'],l:['Builds a structured candidate profile from the CV, verified by a human before use','Discovers roles across many portals and filters out ineligible ones','Match score gates auto-apply; daily caps, one follow-up and a kill switch','Tailors the CV without changing its format or inventing skills','Anything risky — portal submit buttons, LinkedIn messages — stays a manual step']},
+ {t:'AI Playwright Framework',r:'ai-playwright-framework',k:'AI agents',u:'Sep 2026',st:0,p:'An AI test engineer: reads a Jira story through MCP, explores the live app with Playwright MCP, generates tests and runs them by risk.',s:['Playwright','JavaScript','Jira MCP','Playwright MCP','GitHub Actions'],tree:['ai/Prompts/','config/test-risk.js','scripts/priority-runner.js','tests/generated/'],l:['Jira is the source of truth: acceptance criteria → test case → Playwright code, fully traceable','Playwright MCP explores the real app first, so no invented locators or behaviour','Each test carries a risk score and P1–P4 priority; a custom runner executes P1 first','AI failure analysis and CI on GitHub Actions']},
+ {t:'Playwright AI Test Generator',r:'playwright-ai-test-generator',k:'AI agents',u:'Jun 2026',st:0,p:'Turns a GitHub Issue into a pull request: a Copilot agent writes the Playwright test, validates it and opens the PR.',s:['Playwright','Copilot Agent','Guardrails','GitHub Actions'],tree:['.github/workflows/Prompts/','guardrails/Guardrails.md','pages/','tests/'],l:['Requirement in a GitHub Issue → generated, validated test in a PR','Guardrails stop the agent from editing existing framework files','Security checks workflow runs on every generated change','Reuses existing page objects instead of duplicating them']},
+ {t:'SauceDemo Hybrid Framework',r:'saucedemo-playwright-hybrid-framework',k:'Frameworks',u:'May 2026',st:11,p:'A hybrid Playwright framework for SauceDemo: page objects, data-driven tests and a single login reused across the suite.',s:['Playwright','JavaScript','POM','Data-driven','CI'],tree:['GlobalSetup.js','pages/','test-data/','tests/'],l:['Global setup logs in once and saves storage state for every test','Credentials kept in environment variables, never in code','Test data in JSON for data-driven runs','Login, inventory, cart and sorting suites with HTML reports in CI']},
+ {t:'Event Booking E2E',r:'playwright-automation-BookingEvent',k:'Frameworks',u:'May 2026',st:0,p:'End-to-end tests for an event-booking journey, from login to booking confirmation.',s:['Playwright','JavaScript','POM'],tree:['Pages/','Utils/BasicFunctions.js','tests/Maintest.spec.js'],l:['Six page objects covering the whole booking flow','Handles dynamic data and dynamic elements','Role- and text-based locators for stable tests','Runs in GitHub Actions']}];
+const kinds=['All',...new Set(projects.map(p=>p.k))];
+$('#filters').innerHTML=kinds.map((k,i)=>`<button class="${i?'':'on'}" data-k="${k}">${k}</button>`).join('');
+$('#pgrid').innerHTML=projects.map((p,i)=>`<article class="card proj tilt" data-k="${p.k}" data-i="${i}" tabindex="0"><div class="art"><div class="tree"><b>${p.r}/</b>${p.tree.map(x=>`<span>├─ ${x}</span>`).join('')}</div><span class="pill"${p.priv?' style="background:#f3c8ef;color:#3a1236"':''}>${p.priv?'Private':p.st?`★ ${p.st}`:'✓ CI'}</span></div><h3>${p.t}</h3><p>${p.p}</p><div class="stack2">${p.s.map(x=>`<span>${x}</span>`).join('')}</div><div class="plinks"><span class="mute">${p.u?`Updated ${p.u}`:'In active development'}</span>${p.priv?'<span class="mute">Private repo</span>':`<a href="${GH+p.r}" target="_blank" rel="noopener">View repo ↗</a>`}</div></article>`).join('');
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#filters button').forEach(x=>x.classList.toggle('on',x===b));$$('.proj').forEach(c=>c.classList.toggle('hide',b.dataset.k!=='All'&&c.dataset.k!==b.dataset.k))});
+const dlg=$('#dlg');
+function openP(i){const p=projects[i];$('#dT').textContent=p.t;$('#dP').textContent=p.p;$('#dL').innerHTML=p.l.map(x=>`<li>${x}</li>`).join('');$('#dA').href=GH+p.r;$('#dA').hidden=!!p.priv;dlg.showModal()}
+$('#pgrid').addEventListener('click',e=>{if(e.target.closest('a'))return;const c=e.target.closest('.proj');if(c)openP(c.dataset.i)});
+$('#pgrid').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList.contains('proj'))openP(e.target.dataset.i)});
+$('#dC').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+/* contact */
+const FORMSPREE='mbgyagry'; // Formspree form ID
+if(FORMSPREE)$('#form button[type=submit]').textContent='Send message ▸';
+function mailFallback(n,m,b){const a=document.createElement('a');a.href=`mailto:${EMAIL}?subject=${encodeURIComponent('Hello from '+n)}&body=${encodeURIComponent(b+'\n\n'+n+' · '+m)}`;a.target='_blank';a.click();return `Your email app should open with the message ready. If it doesn't, write to ${EMAIL}.`}
+$('#form').addEventListener('submit',async e=>{e.preventDefault();const f=e.currentTarget,n=$('#fName').value,m=$('#fMail').value,b=$('#fMsg').value,s=$('#sent'),btn=f.querySelector('button[type=submit]');
+  if($('#fHp').value)return;
+  if(FORMSPREE){btn.disabled=true;btn.textContent='Sending…';
+    try{const r=await fetch(`https://formspree.io/f/${FORMSPREE}`,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({name:n,email:m,message:b,_subject:'Portfolio message from '+n})});
+      if(!r.ok)throw new Error(r.status);s.textContent=`Thanks, ${n}! Your message is on its way — I'll reply to ${m}.`;f.reset()}
+    catch(_){s.textContent=mailFallback(n,m,b)}
+    btn.disabled=false;btn.textContent='Send message ▸'}
+  else s.textContent=mailFallback(n,m,b);
+  s.classList.add('show')});
+
+/* CV: show the buttons only where the PDF is hosted */
+fetch('Suneina_Jemima_Cheeran_CV.pdf',{method:'HEAD'}).then(r=>{if(!r.ok)throw 0}).catch(()=>$$('.cvbtn').forEach(b=>b.hidden=true));
+/* motion: glow, tilt, magnet, reveal, nav */
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce){
+  addEventListener('pointermove',e=>{const g=$('#glow');g.style.left=e.clientX+'px';g.style.top=e.clientY+'px'});
+  document.addEventListener('pointermove',e=>{
+    const c=e.target.closest('.tilt');$$('.tilt.act').forEach(x=>{if(x!==c){x.style.transform='';x.classList.remove('act')}});
+    if(c&&e.pointerType==='mouse'){const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.classList.add('act');c.style.transform=`perspective(900px) rotateX(${(.5-y)*8}deg) rotateY(${(x-.5)*8}deg)`;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%')}
+    const m=e.target.closest('.magnet');$$('.magnet').forEach(x=>{if(x!==m)x.style.transform=''});
+    if(m){const r=m.getBoundingClientRect();m.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.2}px,${(e.clientY-r.top-r.height/2)*.3}px)`}
+  });
+}
+
+/* experience */
+const roles=[
+ {t:'Senior QA Engineer',c:'QBurst',m:'QB',s:[2026,5],e:[2026,9],k:'GenAI + agents',tools:['Playwright','TypeScript','GenAI','LLMs','MCP','AI agents','DeepEval'],b:['Engineered a GenAI-integrated Playwright system with Planner, Generator and Healer agents for test planning, generation, execution, failure analysis and self-healing.','Connected MCP servers for Jira, GitHub, Playwright, APIs and databases so agents could reach requirements, code, test artifacts and backend data in one workflow.','Used prompt engineering, context management, agent orchestration and structured outputs to make AI-generated tests reliable — cutting repetitive QA work by <em>60%</em>.','Evaluated agent output with DeepEval (task completion, correctness, relevance, faithfulness) to catch inconsistent AI-generated scenarios.']},
+ {t:'Software Quality Analyst',c:'Infosys',m:'IN',s:[2024,6],e:[2026,5],k:'Playwright frameworks',tools:['Playwright','JavaScript','RestAssured','Salesforce','GitHub Copilot','Claude'],b:['Designed end-to-end Playwright frameworks for UI, API and cross-browser testing, cutting execution time by <em>40%</em>.','Applied the Page Object Model to cut test maintenance effort by <em>30%</em>.','Sped up test design, debugging and code optimisation with AI coding assistants.','Built AI-agent workflows for test planning, generation, failure analysis and healing, and tested LLM features for prompt handling, accuracy and hallucinations.']},
+ {t:'Software Quality Engineer',c:'Infosys',m:'IN',s:[2022,3],e:[2024,6],k:'Selenium + API',tools:['Selenium','Java','Postman','SQL','GitHub Actions','Jira'],b:['Automated UI and regression tests with Selenium, raising regression automation coverage by <em>30%</em> across <em>80+</em> workflows.','Automated API checks across <em>50+</em> APIs, chaining requests to validate end-to-end microservice flows.','Ran <em>100+</em> SQL validation scenarios for UI-to-database integrity, lifting backend defect detection by <em>20%</em>.','Reviewed stories for testability before development, cutting requirement rework by <em>15%</em> over 25+ sprints.']}];
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const mi=d=>d[0]*12+d[1]-1, md=d=>MON[d[1]-1]+' '+d[0];
+const durTxt=n=>{const y=Math.floor(n/12),m=n%12;return [y&&`${y}<small style="font-size:.4em"> yr${y>1?'s':''}</small>`,m&&`${m}<small style="font-size:.4em"> mo</small>`].filter(Boolean).join(' ')};
+$('#track').innerHTML=roles.map((r,i)=>`<button class="role" role="tab" data-i="${i}" aria-selected="false"><b>${r.t}</b><span>${r.c} · ${md(r.s)} – ${md(r.e)}</span><i class="t"></i></button>`).join('');
+let cur=0,auto=true,timer=null;
+function show(i){cur=(i+roles.length)%roles.length;const r=roles[cur];
+  $$('.role').forEach((b,j)=>{b.classList.toggle('on',j===cur);b.setAttribute('aria-selected',j===cur);const t=b.querySelector('.t');t.style.transition='none';t.style.width='0'});
+  $('#detail').innerHTML=`<div class="fade"><div style="display:flex;justify-content:space-between;align-items:start;gap:12px"><div class="mono">${r.m}</div><span class="tag">${r.k}</span></div><h3>${r.t}</h3><div class="co">${r.c}</div><div class="dur"><span class="dot">${durTxt(mi(r.e)-mi(r.s))}</span><span class="mute">${md(r.s)} – ${md(r.e)}</span></div><div class="stack2" style="margin-top:12px">${r.tools.map(x=>`<span>${x}</span>`).join('')}</div><ul>${r.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="xnav"><button id="xPrev" aria-label="Previous role">←</button><button id="xNext" aria-label="Next role">→</button><button id="xPlay" aria-label="Play or pause timeline" style="width:auto;padding:0 18px;border-radius:999px;font:600 14px 'Plus Jakarta Sans',sans-serif">${auto?'❚❚ Pause':'▸ Play'}</button></div></div>`;
+  if(auto&&!reduce){const t=$$('.role')[cur].querySelector('.t');requestAnimationFrame(()=>requestAnimationFrame(()=>{t.style.transition='width 9s linear';t.style.width='100%'}));clearTimeout(timer);timer=setTimeout(()=>show(cur+1),9000)}}
+function stop(){auto=false;clearTimeout(timer)}
+$('#track').addEventListener('click',e=>{const b=e.target.closest('.role');if(b){stop();show(+b.dataset.i)}});
+$('#track').addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();stop();show(cur+(e.key==='ArrowDown'?1:-1));$$('.role')[cur].focus()}});
+$('#detail').addEventListener('click',e=>{const id=e.target.id;if(id==='xPrev'){stop();show(cur-1)}if(id==='xNext'){stop();show(cur+1)}if(id==='xPlay'){auto=!auto;if(!auto)clearTimeout(timer);show(cur)}});
+const certs=[['ISTQB Certified Tester','Foundation Level'],['HackerRank SQL','Certification'],['Lean Six Sigma','White Belt']];
+$('#certs').innerHTML=certs.map(([n,d])=>`<div class="card cert reveal"><div class="icon3d"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L8 21l4-2 4 2-1-7.5"/></svg></div><div><b>${n}</b><span>${d}</span></div></div>`).join('');
+let xpSeen=false;
+const io4=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!xpSeen){xpSeen=true;count($('#sYears'),4,'+');count($('#sRep'),60,'%');count($('#sExec'),40,'%');show(0)}},{threshold:.2});
+io4.observe($('#experience'));
+show(0);stop();auto=true;
+
+/* comic roles */
+const K='#15070f';
+const P={
+ detective:`<g><path d="M232 84 Q240 -30 362 -18 Q484 -30 490 84Z" fill="#b07a45"/><path d="M262 70 L300 0 M330 74 L350 -12 M398 74 L404 -14 M450 72 L440 4" stroke="#7a4f27" stroke-width="5" fill="none"/><path d="M240 82 Q190 92 150 122 Q230 124 282 92Z" fill="#8c5a2b"/><path d="M480 80 Q530 90 560 118 Q500 122 452 92Z" fill="#8c5a2b"/><path d="M360 -10 l0 -22" stroke-width="8"/></g>
+ <g><line x1="168" y1="392" x2="236" y2="480" stroke="#7a4f27" stroke-width="20"/><circle cx="122" cy="336" r="70" fill="#d8f3ff" fill-opacity=".75"/><ellipse cx="122" cy="340" rx="20" ry="26" fill="#ff4d6d"/><circle cx="122" cy="312" r="11" fill="${K}"/><path d="M102 330 l-18 -10 M102 348 l-20 4 M142 330 l18 -10 M142 348 l20 4 M112 316 l-8 -16 M132 316 l8 -16" stroke-width="4" fill="none"/><line x1="122" y1="318" x2="122" y2="366" stroke-width="3"/></g>`,
+ lead:`<g><path d="M244 100 Q236 -20 362 -14 Q488 -20 482 96Z" fill="#23305e"/><rect x="244" y="66" width="238" height="30" fill="#fff"/><path d="M250 98 Q190 104 150 132 Q238 134 300 104Z" fill="${K}"/><circle cx="350" cy="40" r="20" fill="#ffd84d"/><path d="M340 40 l8 8 l14 -16" stroke-width="4" fill="none"/></g>
+ <g transform="rotate(-8 115 520)"><rect x="40" y="410" width="160" height="220" rx="12" fill="#c98b4a"/><rect x="56" y="438" width="128" height="178" fill="#fff"/><rect x="88" y="398" width="64" height="30" rx="8" fill="#9aa3b5"/><path d="M70 470 l10 10 l18 -20 M70 520 l10 10 l18 -20 M70 570 l10 10 l18 -20" stroke="#18a058" stroke-width="6" fill="none"/><path d="M112 474 h56 M112 524 h56 M112 574 h40" stroke-width="5"/></g>`,
+ mentor:`<g><path d="M262 92 Q360 54 458 92 L456 120 Q360 92 264 120Z" fill="#222"/><path d="M196 56 L360 0 L524 50 L360 110Z" fill="#2b2b2b"/><circle cx="360" cy="55" r="9" fill="#ffd84d"/><path d="M360 55 L486 66 L492 150" stroke="#ffd84d" stroke-width="6" fill="none"/><path d="M480 150 l12 40 l12 -40Z" fill="#ffd84d" stroke-width="4"/></g>
+ <g transform="rotate(-6 120 380)"><rect x="10" y="300" width="220" height="160" rx="8" fill="#1f3a34" stroke="#8c5a2b" stroke-width="12"/><text x="30" y="350" fill="#fff" stroke="none" font-size="28" font-weight="800" font-family="Plus Jakarta Sans,sans-serif">expect(</text><text x="44" y="392" fill="#ffd84d" stroke="none" font-size="28" font-weight="800" font-family="Plus Jakarta Sans,sans-serif">you).toGrow</text><text x="30" y="434" fill="#7ee8b5" stroke="none" font-size="28" font-weight="800" font-family="Plus Jakarta Sans,sans-serif">✓ passed</text></g>`,
+ whisper:`<g><path d="M232 168 Q236 -54 470 150" stroke="${K}" stroke-width="22" fill="none"/><path d="M232 168 Q236 -54 470 150" stroke="#ff8fc7" stroke-width="10" fill="none"/><rect x="372" y="150" width="78" height="104" rx="30" fill="#ff8fc7"/><rect x="200" y="140" width="46" height="70" rx="18" fill="#ff8fc7"/></g>
+ <g fill="none" stroke-width="7"><path d="M170 150 Q150 190 170 230"/><path d="M140 125 Q105 190 140 255"/><path d="M110 100 Q60 190 110 280"/></g>
+ <g transform="rotate(-8 100 440)"><rect x="20" y="380" width="170" height="130" fill="#fff36b"/><text x="38" y="430" stroke="none" fill="${K}" font-size="30" font-weight="900" font-family="Plus Jakarta Sans,sans-serif">AC-3?</text><text x="38" y="474" stroke="none" fill="#c2185b" font-size="24" font-weight="800" font-family="Plus Jakarta Sans,sans-serif">edge case!</text></g>`,
+ bridge:`<g><path d="M236 96 Q232 -14 362 -16 Q492 -14 488 96Z" fill="#ffc21a"/><path d="M362 -16 L362 90 M300 0 Q290 40 292 92 M424 0 Q434 40 432 92" stroke-width="5" fill="none"/><path d="M212 100 Q362 76 512 100 Q362 124 212 100Z" fill="#ffb000"/></g>
+ <g><path d="M0 610 Q130 470 260 610" fill="none" stroke-width="12"/><rect x="-10" y="604" width="280" height="24" fill="#c98b4a"/><path d="M40 604 V560 M90 604 V515 M130 604 V500 M170 604 V515 M220 604 V560" stroke-width="5"/></g>
+ <g font-family="Plus Jakarta Sans,sans-serif" font-weight="900" font-size="22"><rect x="-30" y="520" width="80" height="40" rx="10" fill="#6fd6ff"/><text x="-14" y="548" stroke="none" fill="${K}">Dev</text><rect x="90" y="440" width="80" height="40" rx="10" fill="#7ee8b5"/><text x="110" y="468" stroke="none" fill="${K}">QA</text><rect x="196" y="520" width="104" height="40" rx="10" fill="#ff8fc7"/><text x="206" y="548" stroke="none" fill="${K}">Product</text></g>`,
+ award:`<g><path d="M262 92 L276 6 L322 54 L362 -6 L402 54 L448 6 L462 92Z" fill="#ffd84d"/><circle cx="362" cy="66" r="10" fill="#ff4d6d"/><circle cx="306" cy="76" r="7" fill="#6fd6ff"/><circle cx="418" cy="76" r="7" fill="#7ee8b5"/></g>
+ <g><path d="M60 360 H200 Q200 470 130 486 Q60 470 60 360Z" fill="#ffd84d"/><path d="M60 380 Q20 380 24 414 Q30 446 70 440 M200 380 Q240 380 236 414 Q230 446 190 440" fill="none" stroke-width="8"/><rect x="112" y="486" width="36" height="40" fill="#ffd84d"/><rect x="74" y="526" width="112" height="30" rx="6" fill="#8c5a2b"/><path d="M130 386 l10 22 l24 2 l-18 16 l6 24 l-22 -13 l-22 13 l6 -24 l-18 -16 l24 -2Z" fill="#fff" stroke-width="4"/></g>
+ <g stroke-width="3"><rect x="20" y="220" width="18" height="10" fill="#ff4d6d" transform="rotate(30 29 225)"/><rect x="210" y="250" width="18" height="10" fill="#6fd6ff" transform="rotate(-20 219 255)"/><rect x="40" y="600" width="18" height="10" fill="#7ee8b5" transform="rotate(50 49 605)"/><rect x="230" y="330" width="18" height="10" fill="#b9a1ff"/><circle cx="90" cy="270" r="8" fill="#ffd84d"/><circle cx="196" cy="580" r="8" fill="#ff8fc7"/><rect x="500" y="20" width="18" height="10" fill="#ff4d6d" transform="rotate(-30 509 25)"/></g>`,
+ agent:`<g><path d="M250 92 Q358 -18 470 86" stroke="#9aa3b5" stroke-width="14" fill="none"/><path d="M312 34 l-14 -10 l18 -10 l-14 -10 l18 -10 l-10 -14" fill="none" stroke-width="5"/><circle cx="306" cy="-36" r="14" fill="#ff4d6d"/><path d="M412 34 l14 -10 l-18 -10 l14 -10 l-18 -10 l10 -14" fill="none" stroke-width="5"/><circle cx="418" cy="-36" r="14" fill="#7ee8b5"/></g>
+ <g><line x1="120" y1="236" x2="120" y2="200" stroke-width="6"/><circle cx="120" cy="194" r="12" fill="#ff4d6d"/><rect x="50" y="236" width="140" height="110" rx="26" fill="#cfd6e6"/><rect x="70" y="258" width="100" height="62" rx="16" fill="#1d2440"/><circle cx="100" cy="288" r="9" fill="#7ee8b5" stroke="none"/><circle cx="140" cy="288" r="9" fill="#7ee8b5" stroke="none"/><path d="M104 306 Q120 316 136 306" stroke="#7ee8b5" stroke-width="4" fill="none"/><rect x="66" y="354" width="108" height="96" rx="20" fill="#b9a1ff"/><path d="M174 380 Q214 360 222 320" stroke-width="10" fill="none"/><text x="84" y="412" stroke="none" fill="${K}" font-size="22" font-weight="900" font-family="Plus Jakarta Sans,sans-serif">heal()</text></g>`};
+const HEAD={blue:[335,10,190],red:[335,6,200],blackdress:[225,8,175],denim:[270,12,200],blacktop:[300,10,170],teal:[355,10,170]};
+const croles=[
+ ['Bug Detective','Finds what others miss.','#f3d9a4','detective','denim','50+ hidden defects found through structured exploratory testing.'],
+ ['Team Lead Proxy','Steps up when it counts.','#a9d8ff','lead','blue','Stepped in as acting QA lead to keep releases on time.'],
+ ['Mentor Mode','Grows the people around her.','#a8e6cf','mentor','blackdress','Guides junior QA engineers through the tricky bits.'],
+ ['Requirement Whisperer','Hears what the story leaves out.','#f6b6d0','whisper','red','Spots requirement gaps before a line of code is written.'],
+ ['Bridge Builder','Connects the whole team.','#f7c59f','bridge','blacktop','Gets Product, Dev and QA talking — defects resolved 20% faster.'],
+ ['Award Collector','Recognised for ownership.','#cdb8ff','award','teal','Multiple Insta Awards and a client shout-out for ownership.'],
+ ['Agent Tamer','Keeps the robots honest.','#9fe3f0','agent','blacktop','Teaches AI agents to write, run and heal tests — then checks their work.']];
+$('#rlist').innerHTML=croles.map((r,i)=>`<button class="rbtn" role="tab" aria-selected="false" data-i="${i}" style="--c:${r[2]}"><i>${String(i+1).padStart(2,'0')}</i><b>${r[0]}</b><span>${r[5]}</span></button>`).join('');
+Object.keys(HEAD).forEach(k=>{const im=new Image();im.src=`r_${k}.webp`});
+let ri=0,rAuto=true,rT=null;const panel=$('#panel');
+function role(i){ri=(i+croles.length)%croles.length;const r=croles[ri];
+  panel.style.setProperty('--rc',r[2]);$('#capn').textContent=`${String(ri+1).padStart(2,'0')} / ${String(croles.length).padStart(2,'0')} · ${r[1]}`;$('#cap').textContent=r[0];$('#pow').textContent=r[5];$('#me2').src=`r_${r[4]}.webp`;$('#props').innerHTML=P[r[3]];
+  const [hx,hy,hw]=HEAD[r[4]],sc=hw/220;$('#props').firstElementChild.setAttribute('transform',`translate(${(hx-360*sc).toFixed(1)} ${(hy-24*sc).toFixed(1)}) scale(${sc.toFixed(3)})`);
+  $$('.rbtn').forEach((b,j)=>{b.classList.toggle('on',j===ri);b.setAttribute('aria-selected',j===ri)});
+  const ab=$$('.rbtn')[ri],rl=$('#rlist');if(rl.scrollWidth>rl.clientWidth)rl.scrollTo({left:ab.offsetLeft-rl.offsetLeft,behavior:reduce?'auto':'smooth'});
+  if(!reduce){panel.classList.remove('go','idle');void panel.offsetWidth;panel.classList.add('go');setTimeout(()=>panel.classList.add('idle'),1000)}
+  clearTimeout(rT);if(rAuto&&!reduce)rT=setTimeout(()=>role(ri+1),5000)}
+$('#rlist').addEventListener('click',e=>{const b=e.target.closest('.rbtn');if(b){rAuto=false;role(+b.dataset.i)}});
+panel.addEventListener('click',()=>{rAuto=false;role(ri+1)});
+panel.addEventListener('pointerenter',()=>clearTimeout(rT));
+panel.addEventListener('pointerleave',()=>{if(rAuto&&!reduce){clearTimeout(rT);rT=setTimeout(()=>role(ri+1),2000)}});
+role(0);clearTimeout(rT);let rSeen=false;new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!rSeen){rSeen=true;o.disconnect();role(0)}},{threshold:.3}).observe(panel);
+
+/* courses */
+const courses=[
+ {t:'Building Custom MCP Servers for Quality Engineering',p:'Test Automation University',k:'TAU',by:'Paul Turchinetz',d:'Dec 17, 2026',len:'1 h 54 min · 6 chapters',h:1.9,ai:1,img:'tau-mcp-servers',id:'Cert ID 2b20ddf0'},
+ {t:'Playwright & Agentic AI: Building Autonomous Test Frameworks',p:'Test Automation University',k:'TAU',by:'Rex Jones II',d:'Dec 16, 2026',len:'1 h 45 min · 5 chapters',h:1.75,ai:1,img:'tau-playwright-agentic-ai',id:'Cert ID 7ce1515e'},
+ {t:'Claude Code 101',p:'Claude Academy',k:'Other',by:'Anthropic',d:'Nov 5, 2026',len:'Course completion badge',h:0,ai:1,img:'claude-code-101',u:'https://academy.claude.com/verify/5e34bf05429c2b34d241dd3ed1839350'},
+ {t:'One Million Prompters: Prompt Engineering for AI Systems',p:'Dubai Future Foundation',k:'Other',by:'Dubai Centre for Artificial Intelligence',d:'Dubai initiative',len:'Prompt engineering programme',h:0,ai:1,img:'dff-1m-prompters',id:'Scan the QR code on the certificate'},
+ {t:'Introduction to Machine Learning Models (AI) Testing',p:'Udemy',k:'Udemy',by:'Rahul Shetty Academy',d:'Jul 27, 2026',len:'5 hours',h:5,ai:1,img:'udemy-ml-testing',u:'https://ude.my/UC-ef340b88-b104-4b61-8459-abdf5b6d0e8b'},
+ {t:'Learn Git in Depth with Bitbucket: Practical Workflows',p:'Udemy',k:'Udemy',by:'QA Click Academy, Rahul Shetty Academy',d:'Jul 17, 2026',len:'6.5 hours',h:6.5,ai:0,img:'udemy-git',u:'https://ude.my/UC-0d44cc92-fc64-4641-92ca-9c2d4dbcd57c'},
+ {t:'Testing AI Systems with DeepEval: AI Agents, Chatbots & RAG',p:'Udemy',k:'Udemy',by:'Rahul Shetty Academy',d:'Jul 8, 2026',len:'8 hours',h:8,ai:1,img:'udemy-deepeval',u:'https://ude.my/UC-7dbb0829-2729-40ff-b332-0864fe1c1960'},
+ {t:'GenAI & AI Agents for QA Automation | Copilot & Claude Code',p:'Udemy',k:'Udemy',by:'Rahul Shetty Academy',d:'Jul 1, 2026',len:'11 hours',h:11,ai:1,img:'udemy-genai-agents',u:'https://ude.my/UC-d4932d92-1697-4970-ac2d-9735efbd282c'},
+ {t:'Playwright JS/TS Automation Testing from Scratch & Framework',p:'Udemy',k:'Udemy',by:'Rahul Shetty Academy',d:'May 8, 2026',len:'25 hours',h:25,ai:0,img:'udemy-playwright',u:'https://ude.my/UC-096d4681-555c-477d-b26a-4e4539a06c3b'}];
+const ck=['All','TAU','Udemy','Other'];
+$('#cfilters').innerHTML=ck.map((k,i)=>`<button class="${i?'':'on'}" data-k="${k}">${k==='TAU'?'Test Automation University':k==='Other'?'AI programmes':k}</button>`).join('');
+$('#cgrid').innerHTML=courses.map((c,i)=>`<article class="card course reveal" data-k="${c.k}"><button class="thumb" data-i="${i}" aria-label="View certificate: ${c.t}"><img src="${c.img}-sm.webp" alt="" loading="lazy" width="520" height="383"></button><h3 title="${c.t}">${c.t}</h3><p class="meta">${c.p} · ${c.d}</p><p class="meta">${c.len}${c.u?`<a href="${c.u}" target="_blank" rel="noopener">Verify ↗</a>`:''}</p></article>`).join('');
+$('#cfilters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#cfilters button').forEach(x=>x.classList.toggle('on',x===b));$$('.course').forEach(c=>c.classList.toggle('hide',b.dataset.k!=='All'&&c.dataset.k!==b.dataset.k))});
+const cdlg=$('#cdlg');let ci=0;
+function cshow(i){ci=(i+courses.length)%courses.length;const c=courses[ci];$('#cImg').src=`${c.img}.webp`;$('#cImg').alt=`Certificate: ${c.t}`;$('#cCap').textContent=`${c.p} · ${c.d}`;const v=$('#cVer');v.hidden=!c.u;if(c.u)v.href=c.u}
+$('#cgrid').addEventListener('click',e=>{const b=e.target.closest('.thumb');if(b){cshow(+b.dataset.i);cdlg.showModal()}});
+$('#cPrev').addEventListener('click',()=>cshow(ci-1));$('#cNext').addEventListener('click',()=>cshow(ci+1));$('#cClose').addEventListener('click',()=>cdlg.close());
+cdlg.addEventListener('click',e=>{if(e.target===cdlg)cdlg.close()});
+cdlg.addEventListener('keydown',e=>{if(e.key==='ArrowRight')cshow(ci+1);if(e.key==='ArrowLeft')cshow(ci-1)});
+let cSeen=false;new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!cSeen){cSeen=true;o.disconnect();count($('#cN'),courses.length);count($('#cH'),Math.floor(courses.reduce((a,c)=>a+c.h,0)),'+');count($('#cA'),courses.filter(c=>c.ai).length,` of ${courses.length}`)}},{threshold:.3}).observe($('#courses'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.reveal').forEach(el=>io.observe(el));
+let skillsShown=false;
+const io2=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!skillsShown){skillsShown=true;pick(1)}},{threshold:.3});io2.observe($('#water'));
+const secs=['home','roles','lab','experience','courses','journey','projects','contact'];
+const io3=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('nav .links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(id=>io3.observe(document.getElementById(id)));
+
+/* command palette */
+const cmds=[['Download CV','#cv'],['Home','#home'],['Soft skills','#roles'],['Run the test suite','#lab'],['Skills glass','#lab'],['Work experience','#experience'],['Courses and certificates','#courses'],['Journey','#journey'],['Projects','#projects'],['Instagram','#content'],['Contact','#contact']];
+const cmd=$('#cmd');let sel=0;
+function draw(){const q=$('#cmdIn').value.toLowerCase(),list=cmds.filter(c=>c[0].toLowerCase().includes(q));sel=Math.min(sel,Math.max(0,list.length-1));$('#cmdList').innerHTML=list.map((c,i)=>`<li data-h="${c[1]}" class="${i===sel?'sel':''}">${c[0]}</li>`).join('');return list}
+function go(h){cmd.close();if(h==='#cv'){$('.cvbtn').click();return}document.querySelector(h).scrollIntoView({behavior:reduce?'auto':'smooth'})}
+addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();$('#cmdIn').value='';sel=0;draw();cmd.showModal()}});
+$('#cmdIn').addEventListener('input',()=>{sel=0;draw()});
+$('#cmdIn').addEventListener('keydown',e=>{const l=draw();if(e.key==='ArrowDown'){sel=(sel+1)%l.length;draw()}if(e.key==='ArrowUp'){sel=(sel-1+l.length)%l.length;draw()}if(e.key==='Enter'&&l[sel])go(l[sel][1])});
+$('#cmdList').addEventListener('click',e=>{const li=e.target.closest('li');if(li)go(li.dataset.h)});
+cmd.addEventListener('click',e=>{if(e.target===cmd)cmd.close()});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#fName,#fMail,#fMsg').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
